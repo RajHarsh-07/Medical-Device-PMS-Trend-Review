@@ -26,8 +26,27 @@ Independent exercise on public data: a post-market surveillance review of advers
 ## Files
 | File | Contents |
 |---|---|
-| `Prismaflex_MAUDE_PMS_Review_May-Oct2026.xlsx` | Data, Pareto, monthly trend, reporting lag, serious-case review and reportability assessment |
 | `Prismaflex_MAUDE_PMS_Review_Summary.pdf` | Two-page written summary, escalation recommendations and limitations |
+| `Module1B_Attachments_A_C_MAUDE_Workbook_RCA.xlsx` | Data, Pareto, monthly trend, reporting lag, serious-case review and reportability assessment, plus the Root Cause Analysis(RCA) tab used by the CAPA exercise below |
+| `Module1A_ZOLL_Warning_Letter_Worksheet.xlsx` | Module 1A: warning letter breakdown |
+| `Module1B_CAPA_Record.pdf` / `.docx` | Module 1B: CAPA record for Fluid/Blood Leak |
+| `Module1B_Attachment_B_Ishikawa.png` / `.pdf` | Module 1B: Ishikawa (fishbone) diagram |
+
+## Training exercises: CAPA and root cause analysis
+
+### Module 1A: Warning letter breakdown
+The FDA warning letter to ZOLL Medical Corporation (30 April 2026), with each CAPA and complaint-handling finding mapped to ISO 13485:2016 Clauses 8.2.2, 8.4 and 8.5.2: the requirement, what the firm did, and what a compliant CAPA would have done.
+
+### Module 1B: CAPA record, Fluid/Blood Leak
+A full CAPA record (ISO 13485 Clauses 8.5.2 and 8.5.3) built on the MAUDE data above: problem statement, risk-based decision to open, containment, Ishikawa, 5 Whys, root cause statement, corrective and preventive actions, effectiveness check, risk file updates and closure criteria.
+
+- Root cause analysis covers all 200 Fluid/Blood Leak reports with narrative text (of 345), each coded by leak location, stage found, outcome and cause category (6M + Design).
+- Main finding: leaks split into two groups. Group A (deaeration chamber, filter and tubing) is mostly found at priming, before patient use, which points to manufacturing defects that the final leak test did not detect. Group B (pressure pod, drain bag) fails during treatment.
+- Root causes are hypotheses: MAUDE gives no access to returned product, lot records or test validation data. The CAPA is left open, pending verification.
+
+![Ishikawa diagram](Module1B_Attachment_B_Ishikawa.png)
+
+Prepared with AI assistance; analysis reviewed and edited by me. Training exercises only; not a record of any manufacturer's quality system.
 
 ## Limitations
 MAUDE gives counts, not rates (no denominator of devices in use). Reports are unverified and many devices were not evaluated. Duplicates exist, and recent months are incomplete. This is not a manufacturer investigation.
